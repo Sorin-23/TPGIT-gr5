@@ -8,7 +8,7 @@ public class Test {
 
 	public static void main(String[] args) {
 		
-		Console c = new Console("Nintendo Switch");
+		Console c = new Console("Nintendo Switch",300.0,LocalDate.parse("2017-03-03"));
 		
 		Jeu zelda = new Jeu("Zelda: Breath of the Wild", c);
         Jeu mario = new Jeu("Super Mario Odyssey", c);
@@ -31,5 +31,11 @@ public class Test {
         System.out.println(client);
         
 	}
+
+	Adresse locNintendoStore = new Adresse("2","avenue de Tokyo","Tokyo");
+	Boutique nintendoStore = new Boutique ("Nintendo Store",locNintendoStore);
+	
+	Client sorin = new Client ("Sorin","Macarici");
+	Client jany = new Client ("Jany","Da Costa");
 
 }
