@@ -3,6 +3,8 @@ package nintendo.model;
 public class Jeu {
 
 	private String titre;
+	// private Console console; // mais il peut s'agir d'une console de type Salon, Portable ou Hybride donc on utilise le type Console
+	// mais erreur dans le main 
 	private Console console;
 	private Boutique boutique;
 	
@@ -13,7 +15,6 @@ public class Jeu {
 		this.console = console;
 		this.boutique = boutique;
 	}
-
 
 
 	public String getTitre() {

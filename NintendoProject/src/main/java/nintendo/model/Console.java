@@ -1,10 +1,12 @@
 package nintendo.model;
 
+import java.time.LocalDate;
+
 public abstract class Console {
 
-	private String nom;
-	private double prix;
-	private LocalDate release;
+	protected String nom;
+	protected double prix;
+	protected LocalDate release;
 
 	public Console(String nom, double prix, LocalDate release) {
 		super();
