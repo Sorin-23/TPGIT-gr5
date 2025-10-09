@@ -1,5 +1,7 @@
 package nintendo.test;
 
+import java.time.LocalDate;
+
 import nintendo.model.*;
 
 public class Test {
@@ -19,6 +21,15 @@ public class Test {
         System.out.println(smash);
         System.out.println(pokemon);
         System.out.println(splatoon);
+        
+        Client client = new Client("Macarici", "Sorin");
+        
+        client.ajouterAchat(new Achat(zelda,LocalDate.of(2025, 10, 5), 59.99));
+        client.ajouterAchat(new Achat(mario,LocalDate.of(2025, 10, 5), 49.99));
+        client.ajouterAchat(new Achat(smash,LocalDate.now(), 69.99));
+
+        System.out.println(client);
+        
 	}
 
 }
